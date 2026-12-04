@@ -1,0 +1,26 @@
+{
+  "brand": {
+    "name": "SK STUDIO",
+    "tagline": "Web • Software • Motion",
+    "heroBadge": "Websites • Custom Software • Video Editing & Motion Graphics",
+    "heroTitle": "We craft websites & custom software with cinematic motion.",
+    "heroSubtitle": "From custom websites, business software, and AI automation to After Effects motion graphics, commercial Reels, and Meta/Google Ads — SK STUDIO delivers complete digital & creative production under one roof.",
+    "kpiProjects": "85+",
+    "kpiWings": "6 Wings",
+    "kpiTurnaround": "24–48h"
+  },
+  "contact": {
+    "ceoName": "Salman Khan",
+    "ceoRole": "CEO & Founder",
+    "phone": "+91 7388804037",
+    "teamWhatsapp": "+91 7388103877",
+    "emailPrimary": "ever-india@outlook.com",
+    "emailSecondary": "ever-sine@outlook.com",
+    "address": "20, 14th Cross Rd, Avalahalli New BDA Layout, II Phase, Banashankari 1st Stage, Banashankari, Bengaluru, Karnataka 560085, India"
+  },
+  "appearance": {
+    "defaultTheme": "dark",
+    "enable3DScroll": true,
+    "glassBlur": "20px"
+  }
+}
